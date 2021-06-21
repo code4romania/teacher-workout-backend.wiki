@@ -6,6 +6,6 @@ The prototype, along with UI elements, can be found [in the Figma project](https
 
 [Teacher Workout user types](https://github.com/code4romania/teacher-workout-backend/wiki/Teacher-Workout-user-types)
 
-Teacher Workout Mobile flow
+[Teacher Workout Mobile flow](https://github.com/code4romania/teacher-workout-backend/wiki/Teacher-Workout-Mobile-flow)
 
 Teacher Workout admin panel flow
