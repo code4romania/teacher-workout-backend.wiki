@@ -23,3 +23,8 @@ After the Onboarding process, a user is taken to the lesson domains listing, in 
 # User Profile Flow
 
 # General Purpose Flows
+[These three general purpose buttons](https://drive.google.com/file/d/1cK1jOi1WKXiuKgr05w9kIbeeQqgHNBG7/view?usp=sharing), which exist in the footer of every screen, lead the user to the following sections:
+
+* the Descoperă button takes the user to [First time user - home screen](https://drive.google.com/file/d/1PGH4w2ilLl8RpuEG6wmdWkcOONiKOEiW/view?usp=sharing)
+* the Acasă button takes the user to the [Home screen](https://drive.google.com/file/d/1iYjJb4Co_SP2ytNTEwfdYRMvHgDA-Sij/view?usp=sharing)
+* the Profil button takes the user to [their user profile](https://drive.google.com/file/d/1TLjeEvnWmA6HCFjixDJ5BbV6WJ4mkp77/view?usp=sharing)
