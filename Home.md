@@ -2,7 +2,7 @@ Teacher Workout is an application meant to deliver short, interactive lessons to
 
 The prototype, along with UI elements, can be found [in the Figma project](https://www.figma.com/file/uLiqrlxmOB5xCppIzmiUXV/Teacher-Workout?node-id=0%3A1).
 
-Teacher Workout components
+[Teacher Workout components](https://github.com/code4romania/teacher-workout-backend/wiki/Teacher-Workout-components)
 
 Teacher Workout user types
 
