@@ -9,7 +9,7 @@
 
 # Content creators
 
-* TODO: settle whether the content creator can also do what a logged-in user does
+* **TODO: settle whether the content creator can also do what a logged-in user does**
 * can log into the administration dashboard in the web app
 * can add / edit / delete lesson themes / domains
 * can add / edit / delete lessons
