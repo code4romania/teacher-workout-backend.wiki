@@ -32,6 +32,19 @@ Each lesson consists of text screens with a single button to go forward (and a b
 At the very end, the user gets some Experience Points. Hitting the **Continuă** button takes the user back to the [lesson listing screen](https://drive.google.com/file/d/1phU_HnxV1_W_Yjk8GxfGcY5g9LqTkHM_/view?usp=sharing). There, the lesson they just finished is marked as complete. 
 
 # User Profile Flow
+[This is the Figma flow for the user profile](https://drive.google.com/file/d/1AHyMTegyK7OUv2vTTqm4MV-OTCqvSfp-/view?usp=sharing). Open the [Figma doc](https://www.figma.com/file/uLiqrlxmOB5xCppIzmiUXV/Teacher-Workout?node-id=0%3A1) in order to follow along. 
+
+A user can enter their profile by clicking the general purpose **Profil** button in the footer of the app. At the top they can see their avatar along with the total number of Experience Points that they have achieved. 
+
+The **Rezultate** section of their profile lists all the lesson categories, along with the progress the user has achieved in each. The progress is marked as `lessons completed / total number of lessons in the category`.
+
+The **Setări** section of their profile allows them to:
+
+* change their avatar
+* change their password
+* change the notifications settings
+* log out
+* delete their account
 
 # General Purpose Flows
 [These three general purpose buttons](https://drive.google.com/file/d/1cK1jOi1WKXiuKgr05w9kIbeeQqgHNBG7/view?usp=sharing), which exist in the footer of every screen, lead the user to the following sections:
