@@ -5,15 +5,7 @@
 * can add / edit / delete content creators
 * can add / edit / delete lesson themes / domains
 * can add / edit / delete lessons
-* can see reports about how many users have finished a certain lesson, how many lessons have been attempted from a domain etc. 
-
-# Content creators
-
-* **TODO: settle whether the content creator can also do what a logged-in user does**
-* can log into the administration dashboard in the web app
-* can add / edit / delete lesson themes / domains
-* can add / edit / delete lessons
-* can see reports about how many users have finished a certain lesson, how many lessons have been attempted from a domain etc. 
+* can see reports about how many users have finished a certain lesson, how many lessons have been attempted from a domain etc.
 
 # Logged-in user
 
