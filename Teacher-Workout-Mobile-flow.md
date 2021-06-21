@@ -20,11 +20,22 @@ After the Onboarding process, a user is taken to the lesson domains listing, in 
 
 # Lesson Flow
 
+[This is the lesson flow section](https://drive.google.com/file/d/1TLjeEvnWmA6HCFjixDJ5BbV6WJ4mkp77/view?usp=sharing). Open the [Figma doc](https://www.figma.com/file/uLiqrlxmOB5xCppIzmiUXV/Teacher-Workout?node-id=0%3A1) in order to follow along. 
+
+Each lesson starts with a screen presenting the Title, subtitle, reading time and two buttons:
+
+* **Începe lecția** takes the user to the next screen
+* **Salvează lecția** takes the user to the previous screen. Pressing this button adds the lesson to the **Lecții în curs** section on their [Home screen](https://drive.google.com/file/d/1iYjJb4Co_SP2ytNTEwfdYRMvHgDA-Sij/view?usp=sharing). 
+
+Each lesson consists of text screens with a single button to go forward (and a back button at the top) and quizz screens. Getting the answer right in a quizz highlights the answer and marks it as correct. Getting the answer wrong highlights the answer and marks it as wrong. [These two screens indicate this behavior](https://drive.google.com/file/d/1yT3zHQJ3PWTJ3pdhrEOdCHSv-X_EP8jA/view?usp=sharing). Getting answers wrong does not influence how many points you get at the end.
+
+At the very end, the user gets some Experience Points. Hitting the **Continuă** button takes the user back to the [lesson listing screen](https://drive.google.com/file/d/1phU_HnxV1_W_Yjk8GxfGcY5g9LqTkHM_/view?usp=sharing). There, the lesson they just finished is marked as complete. 
+
 # User Profile Flow
 
 # General Purpose Flows
 [These three general purpose buttons](https://drive.google.com/file/d/1cK1jOi1WKXiuKgr05w9kIbeeQqgHNBG7/view?usp=sharing), which exist in the footer of every screen, lead the user to the following sections:
 
-* the Descoperă button takes the user to [First time user - home screen](https://drive.google.com/file/d/1PGH4w2ilLl8RpuEG6wmdWkcOONiKOEiW/view?usp=sharing)
-* the Acasă button takes the user to the [Home screen](https://drive.google.com/file/d/1iYjJb4Co_SP2ytNTEwfdYRMvHgDA-Sij/view?usp=sharing)
-* the Profil button takes the user to [their user profile](https://drive.google.com/file/d/1TLjeEvnWmA6HCFjixDJ5BbV6WJ4mkp77/view?usp=sharing)
+* the **Descoperă** button takes the user to [First time user - home screen](https://drive.google.com/file/d/1PGH4w2ilLl8RpuEG6wmdWkcOONiKOEiW/view?usp=sharing)
+* the **Acasă** button takes the user to the [Home screen](https://drive.google.com/file/d/1iYjJb4Co_SP2ytNTEwfdYRMvHgDA-Sij/view?usp=sharing)
+* the **Profil** button takes the user to [their user profile](https://drive.google.com/file/d/1TLjeEvnWmA6HCFjixDJ5BbV6WJ4mkp77/view?usp=sharing)
