@@ -15,12 +15,10 @@ This is administration part of the Teacher Workout client.
 
 The administration panel allows the administrator to:
 
-* add / edit / delete users 
-
-The content creators (those with user accounts within the Teacher Workout client) can:
- 
+* add / edit / delete other admins 
 * add / edit / delete courses
 * add / edit / delete course themes
+* see usage statistics (how many users finished a lesson, how many lessons from a theme / domain were finished)
 
 # The backend
 The backend is used by all other components: the client (both the public website and the admin panel), and the two mobile apps. 
