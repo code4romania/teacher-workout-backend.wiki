@@ -26,5 +26,5 @@ The backend is used by all other components: the client (both the public website
 # The Android mobile app and the iOS mobile app
 The mobile apps allows teachers, professors and, in general, logged-in users to go through lessons. 
 Each completed lesson gives the user a certain number of Experience Points. 
-A user can also select the domains that they are interested in, and the mobile app will then recommend other courses within that team.
+A user can also select the themes that they are interested in, and the mobile app will then recommend other courses within that theam.
 The mobile app can also sent relevant notifications to the user.
