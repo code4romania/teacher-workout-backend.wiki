@@ -9,6 +9,7 @@ A user can create an account using:
 * their e-mail address and password - an e-mail is sent to their address in order to confirm their account
 * Google OAuth 2.0 flow
 * Facebook OAuth
+* Apple ID
 
 If a user is not logged in and opens Teacher Workout, the first screen they see is [this one](https://drive.google.com/file/d/1c8ONN6GTeeSGMX9U-wlHfQicNm3T9q6V/view?usp=sharing). 
 
